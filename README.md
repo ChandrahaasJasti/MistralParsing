@@ -1,11 +1,13 @@
 steps:
 
-pip install uv
+1. pip install uv
 
-uv venv
+2.uv venv
 
-source .venv/bin/activate
+3.source .venv/bin/activate
 
-uv sync
+4.uv sync
 
-uv run ocr.py
+5.tranverse to the main_code folder using "cd" command
+
+6.uv run ocr.py
